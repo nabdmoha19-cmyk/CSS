@@ -1,0 +1,170 @@
+/* Nav Bar*/
+
+body{
+      font-family: "Poppins", sans-serif;
+}
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color:rgb(40, 47, 54);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+nav ul{
+    
+    list-style: none;
+}
+nav ul li{
+    display: inline;
+    margin: 12px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: aliceblue;
+}
+nav div{
+    font-size: 29px;
+    margin-left: 62px;
+    color: aliceblue;
+}
+.r{
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 22px;
+    margin: 12px;
+}
+/* Main */
+
+main{
+    background-color: #9DCC4C;
+    padding: 124px;
+    text-align: center;
+    font-size: large;
+    font-size: large;
+    color: aliceblue;
+}
+main article h2{
+    font-size: 32px;
+    margin-bottom: -8px;
+}
+main button{
+    padding: 16px;
+    border-radius: 23px;
+    border: none;
+    color: #9DCC4C;
+    padding-left: 42px;
+    padding-right: 42px;
+    font-size: 19px;
+    
+}
+
+/* Cards*/
+
+.Uni-card{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.Feature{
+    margin-right: 34px;
+    align-items: center;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 82px;
+    margin-bottom: 82px;
+}
+
+
+.card{
+    background-color: antiquewhite;
+    width: 325px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: opx 2px 4px rgb(opx,opx,3px);
+}
+.card image{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.card-content{
+    padding: 20px;
+    margin-bottom: 1px;
+}
+.card-content article h1{
+    margin-bottom: 4px;
+}
+.card-content article p{
+    margin-bottom: 24px;
+}
+
+
+.href{
+    background-color: blue;
+    color: aliceblue;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 12px;
+    
+    
+    
+}
+.price{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 96px;
+    
+}
+.qiimaha{
+    margin-top: 8px;
+    font-size: 21px;
+}
+
+
+/* Footer */
+footer{
+    background-color: rgb(40, 47, 54);
+    padding: 25px;
+   
+    
+    
+}
+.container{
+    display: flex;
+    gap: 8px;
+    margin-left: 176px;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    gap: 183px;
+    color: aliceblue;
+}
+.footer-content article p{
+    padding-left:10px ;
+}
+ul li{
+    list-style: none;
+    padding: 8px;
+}
+ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    margin: 2px;
+}
+.text{
+    font-size: medium;
+    line-height: 24px;
+}
+
+    
+    
